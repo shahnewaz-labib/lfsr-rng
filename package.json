@@ -1,0 +1,28 @@
+{
+  "name": "@duskmeadow/lfsr-rng",
+  "version": "1.0.0",
+  "description": "Minimal LFSR random number generator",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md"
+  ],
+  "keywords": [
+    "lfsr",
+    "rng",
+    "random",
+    "prng",
+    "pseudorandom"
+  ],
+  "author": "shahnewaz-labib",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shahnewaz-labib/lfsr-rng"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "license": "MIT"
+}
